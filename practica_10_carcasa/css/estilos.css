@@ -1,0 +1,135 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.centrado{
+    width: 547px;
+    margin: auto;
+    height: 40px;
+}
+#grovemade {
+    width: 544px;
+    height: 266px;
+    background-image: url(../img/cabecera.jpg);
+    background-position: left -49px;
+    background-size: cover;
+}
+
+#panel_control{
+    padding-top: 237px;
+}
+#panel_control ul li{
+    text-transform: uppercase; 
+    font-size: 5px;
+    padding: 0px 13px;
+    padding-top: 11px;
+/*    background-color: red;*/
+    display: inline-block;
+}
+#panel_control ul li a{
+    padding: 5px 15px;
+    overflow: hidden;
+    text-decoration: none;
+    color: black;
+}
+#panel_control ul li a:hover{
+    color: gray ! important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    color: black;
+}
+#panel_control ul{
+    font-size: 10px;
+    color: #000000;
+    height: 34px;
+    padding-left: 13%;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+#contenedor {
+    height: 445px;
+/*    background-color: blue;*/
+}
+
+
+#contenedor .centrado {
+    height: 445px;
+    background-color: #48484b;
+    width: 544px;
+}
+#contenedor .centrado h3{
+    color: white;
+    font-family: monospace;
+    font-weight: 900;
+    padding-top: 46px;
+    text-align: center;
+    font-size: 9px;
+    
+}
+#contenedor .centrado p#texto_centrado{
+    color: white;
+    padding-top: 10px;
+    margin: auto;
+    width: 411px;
+    font-size: 8px;
+    text-align: center;
+    
+}
+#nubes .cudrando_nubes {
+    padding-top: 62px;
+    padding-left: 6px;
+    float: left;
+    height: 16px;
+    width: 181px;
+/*    background-color: red;*/
+}
+#nubes .cudrando_nubes h4{
+    padding-top: 5px;
+    color:white;
+    font-size: 10px;
+    text-transform: uppercase;
+    float: left;
+}
+#nubes .cudrando_nubes img{
+    float: right;
+}
+
+.imagenes_una_al_lado{
+    float: left;
+    padding-left: 3px;
+    width: 181px;
+/*    background-color: red;*/
+}
+.imagenes_una_al_lado img{
+    padding-top: 23px;
+    width: 176px;
+}
+.imagenes_una_al_lado p{
+    color: white;
+    padding-top: 22px;
+    font-size: 8px;
+}
+#final .centrado{
+    padding-left: 205px;
+    height: 21px;
+    width: 544px;
+/*    background-color: red;*/
+}
+#final .centrado a{
+    position: relative;
+    top: -3px;
+    font-size: 5px;
+    padding-left: 8px; 
+    color: grey;
+    text-decoration: none;
+}
+#final .centrado a:hover{
+    color: black;
+}
+
+
+
+
+
+

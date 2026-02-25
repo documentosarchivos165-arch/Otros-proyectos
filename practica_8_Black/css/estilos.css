@@ -1,0 +1,414 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.centrado{
+    margin: auto;
+    width: 952px;
+/*    background-color: red;*/
+    height: 271px;
+}
+#inicio {
+    background-color: black;
+    margin: auto;
+    height: 271px;
+}
+
+#imagen_Inicio {
+    float: left;
+    padding-top: 44px;
+    width: 202px;
+/*    background-color: blue;*/
+}
+
+#inicio  #panel_Primero{
+    padding-top: 61px;
+    float: right;
+}
+
+#inicio #panel_Primero li{
+    margin-left: 27px;
+    font-size: 14px;
+    list-style-type: none;
+    display: inline ;
+}
+#inicio #panel_Primero li a:hover{
+    color: #ffffff;
+    text-shadow: 0 0 0px #fff, 0 0 5px #fff;
+}
+#inicio #panel_Primero li a{
+    text-decoration: none;
+    color: white;
+}
+/*----------SEGUNDO PANEL----------------*/
+
+#panel_Segundo {
+    padding-top: 137px;
+    list-style: none;
+    float: right;
+}
+#panel_Segundo #boton_1 {
+    background-color: rgb(94, 106, 112) ! important;
+    position: relative;
+    left: -25px;
+}
+#panel_Segundo #boton_2 {
+    position: relative;
+    left: -20px;
+}
+#panel_Segundo #boton_3 {
+    position: relative;
+    left: -15px;
+}
+#panel_Segundo #boton_4 {
+    position: relative;
+    left: -10px;
+}
+#panel_Segundo #boton_5 {
+    position: relative;
+    left: -5px;
+}
+#panel_Segundo a{
+    color: white;
+    text-decoration: none;    
+}
+#panel_Segundo li{
+    font-weight: bold;
+    font-size: 12px;
+    background-color: rgb(131, 174, 180);
+    padding: 6px 48px 6px 5px;
+    display: inline block;
+    float: left;
+}
+#panel_Segundo li:hover{
+    background-color: rgb(94, 106, 112);
+}
+
+#feature_Gris {
+    clear: both;
+    background-color: rgba(107, 105, 105, 0.62);
+    height: 54px;
+}
+
+#foto_Iglesia .centrado img{
+    float: left;
+}
+.texto_Paisley {
+    padding: 23px 31px 43px 638px;
+    color: white;
+    background-color: black;
+    height: 410px;
+}
+.texto_Paisley h4{
+    padding-bottom: 25px;
+    font-size: 19px;
+}
+.texto_Paisley .texto_Color{
+    float: left;
+/*    background-color:red;*/
+    padding-right: 3px;
+    color: skyblue;
+    font-size: 12px;
+    font-style: italic;
+}
+.texto_Paisley p{
+    font-size: 12px;
+}
+.texto_Paisley #texto_Lorem{
+    padding-right:52px ;
+    padding-top: 15px;
+    padding-bottom: 14px;
+}
+#texto_Events {
+    padding-right: 192px;
+}
+#texto_Local {
+    padding-right: 48px;
+}
+
+#foto_Iglesia .centrado .texto_Paisley  a {
+    padding-left: 5px;
+    text-decoration: none;
+    color: skyblue;
+    font-size: 13px;
+}
+
+#case_Study {
+    font-weight: bold;
+    padding: 5px 18px;;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 361px;
+}
+
+#foto_Iglesia .centrado .mover_Imagen_1 img{
+    padding: 8px;
+    position: absolute;
+    top:694px;
+    left: 325px;
+    background-color: #ffffff;
+    width: 40px;
+}
+#foto_Iglesia .centrado .mover_Imagen_2 img{
+    transform: rotate(180deg);
+    padding: 8px;
+    position: absolute;
+    top:694px;
+    left: 285px;
+    background-color: #ffffff;
+    width: 40px;
+}
+#service {
+    float: left;
+/*    background-color: red;*/
+    height: 872px;
+    width: 645px;
+    
+}
+#service h4{
+    color: grey;
+    font-size: 34px;
+    padding-bottom: 32px;
+}
+
+#latest_News {
+/*    background-color: yellow;*/
+}
+#latest_News h4{
+    color: grey;
+    font-size: 20px;
+}
+#latest_News p{
+    color: grey;
+}
+#latest_News .azul_News_We{
+    padding-top: 10px;
+    padding-right: 38px;
+    color: cadetblue;
+    font-weight: bold;
+    font-size: 14px;
+}
+#latest_News hr{
+    margin: auto;
+    width: 254px;
+   float: left;
+}
+
+#contenido_Service {
+    padding-top: 30px;
+     clear: both;
+    height: 1000px;
+/*    background-color: blue;*/
+}
+
+#latest_News  .cuadrando_Imagen img{
+    padding: 11px 3px;
+    float: left;
+    width: 58px;
+}
+#latest_News  .cuadrando_Imagen p{
+    padding-left: 713px;
+    padding-top: 14px;
+    padding-right: 98px;
+    font-size: 11px;
+}
+
+.azul_Light_Effects {
+    padding-left: 713px;
+    color: cadetblue;
+    padding-top: 3px;
+    font-size: 12px;
+    padding-right: 61px;
+    padding-bottom: 18px;
+}
+
+.imagenes_Circulares img{
+    float: left;
+    
+    
+}
+.imagenes_Circulares h3{
+    color: cadetblue;
+    font-size: 14px;
+}
+.imagenes_Circulares p{
+    padding-top: 9px;
+    color: gray;
+    padding-bottom: 10px;
+    padding-right: 41px;
+    font-size: 14px;
+}
+.imagenes_Circulares a{
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    padding: 4px;
+    background-color: cadetblue;
+    text-decoration: none;
+}
+
+
+
+.imagen_De_Fondo {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/installations-home-sign.png);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/installations-home-sign.png);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagen_De_Fondo1 {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/sales.jpg);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo1:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/sales.jpg);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagen_De_Fondo2 {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/hires-home-sign.png);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo2:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/hires-home-sign.png);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagen_De_Fondo3 {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/events-home-sign.png);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo3:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/events-home-sign.png);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagen_De_Fondo4 {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/sales.jpg);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo4:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/sales.jpg);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagen_De_Fondo5 {
+    clear: both;
+    width: 140px;
+    height: 140px;
+    background-image: url(../img/installations-home-sign.png);
+    background-size: cover;
+    color: white;
+/*    background-color: blue;*/
+    float: left
+}
+.imagen_De_Fondo5:hover{
+    float: left;
+     width: 140px;
+    height: 140px;
+    background-image: url(../img/installations-home-sign.png);
+    background-size: cover;
+    background-position: left 140px;
+}
+.imagenes_Circulares {
+    padding-top: 23px;
+    padding-left: 160px;
+}
+
+.separalo_Bien {
+    padding-bottom: 44px;
+}
+
+#final_Pagina {
+    clear: both;
+    background-color: red;
+    height: 504px;
+}
+
+table {
+    border: 1px solid #000;
+}
+
+td {
+    margin: auto;
+    height: 74px;
+    width: 224px;
+    border: 1px solid #000;
+}
+
+#final_Columna1 {
+    font-size: 12px;
+    background-color: blue;
+    height: 446px;
+    width: 250px;
+    float: left;
+}
+#final_Columna2 {
+    background-color: orange;
+    height: 446px;
+    width: 242px;
+    float: left;
+}
+#final_Columna3 {
+    background-color: yellow;
+    height: 446px;
+    width: 250px;
+    float: left;
+}
+#final_Columna4 {
+    background-color: pink;
+    height: 446px;
+    width: 210px;
+    float: left;
+}

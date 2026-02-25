@@ -1,0 +1,408 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+::selection{
+    color:white;
+    background-color: orangered;
+}
+ul li{
+    font-size: 16px;
+    float: right;
+    padding: 29px 17px 0px 17px;
+    list-style: none;
+    display: inline;
+    background-color: rgba(255, 0, 0, 0.3);
+}
+ul li a{
+    color:black;
+     text-decoration: none;
+}
+ul li a:hover{
+    color:rgb(235, 101, 7);
+}
+ul img{
+    background-color: rgba(0, 255, 255, 0.19);
+    float: left;
+}
+.centrado{
+    margin: auto;
+    width: 980px;
+}
+#Cabecera .centrado{
+    margin: auto;
+    width: 980px;
+}
+#Cabecera {
+    padding-top: 47px;
+    background-color:rgba(0, 0, 255, 0.38);
+    width: 980px;
+    margin: auto;
+    height: 139px;
+}
+
+#sofa {
+    height: 485px;
+    background-color: rgba(255, 255, 255, 0.15);
+}    
+
+#teyoland img{
+    padding: 6px 9px;
+    position: relative;
+     width: 980px;
+    height:449px; 
+    left: -1px; 
+    border: 1px solid #000;
+}
+
+#que {
+    position: absolute;
+    left: 460px;
+    top: 267px;
+   
+}
+
+#Boton {
+    border-radius: 11px;
+    background-color: orangered;
+    width: 144px;
+    padding: 19px 16px;
+    position: relative;
+    left: 614px;
+    top:-251px;
+}
+#Boton a{
+    position: absolute;
+    top: 10px;
+    text-decoration: none;
+    color: white;
+}
+#Boton a:hover{
+    color: #e69d17;
+}
+#Boton a img{
+    width: 24px;
+    position: absolute;
+    left: 91px;
+    top: -3px;
+}
+
+
+
+#bienvenidoaestascasa {
+    background-color: rgba(102, 102, 102, 0.15);
+    height: 343px;
+}
+
+#bienvenidoaestascasa .centrado h2{
+    padding-top: 14px;
+   text-align: center;
+   width: 979px;
+    font-size: 36px;
+}
+#bienvenidoaestascasa .centrado img{
+    position:relative;
+    top: 13px;
+    left: 15px;
+}
+
+#bienvenidoaestascasa  hr{
+    width: 1024px;
+    margin:0 auto;
+
+}
+
+
+#bienvenidoaestascasa p{
+  column-gap: 47px ;
+  column-count: 2; 
+  font-size: 16px;
+  color: rgb(102, 102, 102);
+    
+    
+}
+
+#bienvenidoaestascasa .centrado {
+    width: 1035px;
+}
+
+#bienvenidoaestascasa h3 {
+    font-weight: normal;
+    margin:0 auto;
+    font-size: 30px;
+    position: absolute;
+    background-color: orangered;
+    top: 884px;
+    left: 427px;
+    color: white;
+    padding: 24px;
+    border-radius: 12px 12px 0px 0px;
+}
+#bienvenidoaestascasa h3 span{
+    font-weight: bold;
+}
+
+#fabricante {
+    padding-top: 45px;
+/*    background-color: red;*/
+    height: 350px;
+}
+
+#fabricante .centrado {
+/*    background-color: powderblue;*/
+    height: 267px;
+    width: 990px;
+}
+#fabricante .centrado h3{
+    
+    padding-right: 43px;
+    font-size:24px;
+    color:rgb(102, 102, 102);
+    font-weight: normal;
+    padding-bottom: 17px;
+}
+
+#produto {
+/*    background-color: yellow;*/
+    height: 228px;
+    float: left;
+    width: 474px;
+    border: 1px solid rgba(102, 102, 102, 0.66);
+}
+
+#fabricante #martillo {
+    background-size: contain;
+    background-image: url(../img/martillos.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-color: orangered;
+     margin: 11px;
+}
+#fabricante #martillo p{
+    background-color: orangered;
+    height: 205px;
+    width: 56%;
+    
+}
+
+#martillo p{
+    padding-top: 21px;
+    padding-left: 24px;
+    padding-right: 55px;
+   font-size: 27px;
+}
+#especial1 {
+    position: relative;
+    top: 6px;
+    width: 123px;
+}
+
+
+#martillo a{
+    border-radius: 7px;
+    text-decoration: none;
+    color: black;
+    background-color: #fff;
+    font-size: 14px;
+    padding: 9px 29px 9px 9px;
+    position: relative;
+    left: 52px;
+    top: 1px;
+}
+#martillo a:hover{
+    color:grey;
+}
+#martillo a img{
+    position: absolute;
+    left: 74px;
+    top: 9px;
+}
+
+
+
+
+/*-------el lado de la derecha------*/
+
+
+
+#produto1 {
+    background-color: rgba(102, 102, 102, 0.26);
+    height: 228px;
+    float: right;
+    width: 474px;
+    border: 1px solid rgba(102, 102, 102, 0.66);
+}
+
+#fabricante #martillo1 {
+    background-size: contain;
+    background-image: url(../img/chica.jpg);
+    background-repeat: no-repeat;
+    background-position: right 0px;
+    background-color: orangered;
+     margin: 11px;
+}
+#fabricante #martillo1 p{
+    background-color: white;
+    height: 205px;
+    width: 56%;
+    
+}
+
+#martillo1 p{
+    padding-top: 21px;
+    padding-left: 24px;
+    padding-right: 41px;
+   font-size: 27px;
+}
+#martillo1 a{
+    border-radius: 7px;
+    text-decoration: none;
+    color: white;
+    background-color: orangered;
+    font-size: 14px;
+    padding: 9px 29px 9px 9px;
+    position: relative;
+    left: 4px;
+    top: 4px;
+}
+#martillo1 a:hover{
+    color:grey;
+}
+#martillo1 a img{
+    position: absolute;
+    left: 74px;
+    top: 9px;
+}
+#contenido1 {
+/*    background-color: mediumvioletred;*/
+    height: 275px;
+    float: left;
+}
+
+#contenido2 {
+/*    background-color: mediumvioletred;*/
+    height: 275px;
+    margin-right: 0px;
+    float: right;
+
+}
+
+#especial {
+    position: relative;
+    top: 6px;
+    width: 123px;
+}
+
+
+
+#prensa {
+/*    background-color: red;*/
+    height: 493px;
+}
+
+#prensa .centrado p {
+    padding-bottom: 16px;
+    float: left;
+    font-size: 25px;
+    color: rgb(102, 102, 102);
+}
+#prensa .centrado .cuadrado p{
+    padding-top: 12px;
+    padding-left: 8px;
+     float: right;
+    width: 302px;
+    height: 181px;
+    font-size: 16px;
+}
+#prensa .centrado img{
+padding-top: -12px;
+    width: 136px;
+}
+#prensa .centrado .botones{
+    text-decoration: none;
+    background-color: orangered;
+    padding: 9px 16px;
+/*    es aqui xd*/
+    border-radius: 25px;
+    color: white;
+}
+
+
+#prensa .centrado .cuadrado {
+    padding: 25px;
+    float: left;
+    clear: both;
+/*    background-color: skyblue;*/
+    height: 382px;
+    width: 490px;
+    border: 1px solid rgb(102, 102, 102);
+}
+
+.cuadrado1 {
+    float: right;
+/*    background-color: peachpuff;*/
+    height: 160px;
+    width: 490px;
+   border-bottom: 1px solid rgb(102, 102, 102, 102);
+    border-right: 1px solid rgb(102, 102, 102);
+    border-top: 1px solid rgb(102, 102, 102);
+}
+
+.cuadrado2 {
+    padding: 18px 29px 18px 18px;
+    float: right;
+/*    background-color: burlywood;*/
+    height: 222px;
+    width: 490px;
+    border-bottom: 1px solid rgb(102, 102, 102, 102);
+    border-right: 1px solid rgb(102, 102, 102, 102);
+    
+}
+
+.fecha {
+    padding-top: 15px;
+    padding-bottom: 22px;
+    color: rgb(235, 101, 6);
+    font-size: 14px;
+}
+
+#prensa .centrado .cuadrado h6 {
+    font-size: 24px; 
+}
+
+.cuadrado1 h6 {
+    font-size: 20px;
+}
+.cuadrado2 h6 {
+    
+    font-size: 20px;
+}
+.cuadrado1{
+    padding: 18px;
+}
+
+
+
+
+
+#vermasnoticias {
+    text-decoration: none;
+    float: right;
+    color: orangered;
+}
+
+#final {
+/*    background-color: red;*/
+    height: 59px;
+}
+#final p{
+    float: right;
+    color: orangered
+}
+#final a{
+    padding-left: 26px;
+    text-decoration: none;
+    color: darkgrey;
+}

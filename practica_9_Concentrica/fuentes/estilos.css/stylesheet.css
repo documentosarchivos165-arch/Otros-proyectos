@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'DIN';
+    src: url('../fuentes/DIN.eot');
+    src: url('../fuentes/DIN.eot?#iefix') format('../fuentes/embedded-opentype'),
+        url('../fuentes/DIN.woff2') format('woff2'),
+        url('../fuentes/DIN.woff') format('woff'),
+        url('../fuentes/DIN.ttf') format('truetype'),
+        url('../fuentes/DIN.svg#DIN') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
